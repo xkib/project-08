@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akibul Islam - About Me</title> <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top"> 
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Akibul Islam</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html" class="active">About Me</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Portfolio <i class="bi bi-caret-down-fill"></i></a>
+                    <div class="dropdown-content">
+                        <a href="photo_gallery.html">Photo Gallery</a>
+                        <a href="protfilo.html">Protfilo Details</a>
+                    </div>
+                </li>
+                <li><a href="singup.html">Sign Up</a></li> 
+                <li><a href="contuct_us.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container main-content full-width" style="min-height: 80vh;">
+        <div class="main-column full-width">
+            <h2>About Me</h2>
+            <p>I am Akibul Islam, an aspiring Software Engineer. I am passionate about coding and building impactful projects. This is my portfolio website where I share my journey and work.</p>
+            <p>I focus primarily on web technologies and constantly strive to learn new skills.</p>
+            
+            <div style="height: 1200px; text-align: center; padding-top: 100px; color: #aaa;">
+                <p>...Scroll to see the button appear...</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-column"><h3>About Me</h3><p>An aspiring Software Engineer.</p></div>
+            <div class="footer-column"><h3>Contact</h3><p>Email: akibulislam787898@gmail.com</p></div>
+            <div class="footer-column"><h3>Follow Me</h3><div class="social-icons">...</div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2025 Akibul Islam. All Rights Reserved.</p></div>
+    </footer>
+    
+    <a href="#top" id="scroll-to-top-btn" class="scroll-btn">
+        <i class="bi bi-arrow-up-circle-fill"></i>
+    </a>
+
+    <script>
+        const scrollButton = document.getElementById('scroll-to-top-btn');
+        const scrollThreshold = 400; 
+
+        function toggleScrollButton() {
+            if (window.scrollY > scrollThreshold) {
+                scrollButton.style.opacity = '1';
+                scrollButton.style.visibility = 'visible';
+            } else {
+                scrollButton.style.opacity = '0';
+                scrollButton.style.visibility = 'hidden';
+            }
+        }
+
+        window.addEventListener('scroll', toggleScrollButton);
+        window.addEventListener('load', toggleScrollButton);
+    </script>
+</body>
+</html>
